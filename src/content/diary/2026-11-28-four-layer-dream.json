@@ -1,0 +1,36 @@
+{
+  "no": "NO.34",
+  "slug": "four-layer-dream",
+  "title": "一个参数拧出四层宇宙，最后三秒太疯了",
+  "pillar": "炫技卡点",
+  "status": "published",
+  "date": "2026-11-28",
+  "platforms": {
+    "xhs": {
+      "title": "一个参数拧出四层宇宙，最后三秒太疯了",
+      "url": "https://www.xiaohongshu.com/explore/6b0ac1b90000000016032ca9",
+      "published_at": "2026-11-28T19:57:45+08:00"
+    },
+    "douyin": {
+      "title": "💫",
+      "url": "https://www.douyin.com/video/7713190742034833147",
+      "published_at": "2026-11-28T19:59:25+08:00"
+    }
+  },
+  "samples": [
+    {
+      "platform": "douyin",
+      "sampled_at": "2026-12-01T21:50:25+08:00",
+      "source": "tikhub",
+      "hours_since_publish": 73.85,
+      "bucket": "72h",
+      "label": "≈72h（实测 73.85h）",
+      "metrics": {
+        "likes": 4,
+        "collects": 0,
+        "comments": 2,
+        "shares": 0
+      }
+    }
+  ]
+}

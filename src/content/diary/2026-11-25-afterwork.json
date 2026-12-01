@@ -73,6 +73,34 @@
         "comments": 2,
         "shares": 0
       }
+    },
+    {
+      "platform": "xhs",
+      "sampled_at": "2026-12-01T19:50:07+08:00",
+      "source": "tikhub",
+      "hours_since_publish": 145.44,
+      "bucket": "7d",
+      "label": "≈7d（实测 145.44h）",
+      "metrics": {
+        "likes": 2,
+        "collects": 1,
+        "comments": 0,
+        "shares": 0
+      }
+    },
+    {
+      "platform": "douyin",
+      "sampled_at": "2026-12-01T19:50:11+08:00",
+      "source": "tikhub",
+      "hours_since_publish": 145.41,
+      "bucket": "7d",
+      "label": "≈7d（实测 145.41h）",
+      "metrics": {
+        "likes": 5,
+        "collects": 0,
+        "comments": 2,
+        "shares": 0
+      }
     }
   ]
 }
