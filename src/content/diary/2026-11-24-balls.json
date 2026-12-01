@@ -45,6 +45,62 @@
         "comments": 0,
         "shares": 2
       }
+    },
+    {
+      "platform": "douyin",
+      "sampled_at": "2026-11-27T07:46:55+08:00",
+      "source": "tikhub",
+      "hours_since_publish": 60.23,
+      "bucket": "72h",
+      "label": "≈72h（实测 60.23h）",
+      "metrics": {
+        "likes": 14,
+        "collects": 7,
+        "comments": 0,
+        "shares": 2
+      }
+    },
+    {
+      "platform": "xhs",
+      "sampled_at": "2026-11-27T17:48:43+08:00",
+      "source": "tikhub",
+      "hours_since_publish": 70.29,
+      "bucket": "72h",
+      "label": "≈72h（实测 70.29h）",
+      "metrics": {
+        "likes": 9,
+        "collects": 3,
+        "comments": 0,
+        "shares": 0
+      }
+    },
+    {
+      "platform": "xhs",
+      "sampled_at": "2026-11-30T19:49:32+08:00",
+      "source": "tikhub",
+      "hours_since_publish": 144.31,
+      "bucket": "7d",
+      "label": "≈7d（实测 144.31h）",
+      "metrics": {
+        "likes": 9,
+        "collects": 3,
+        "comments": 0,
+        "shares": 0
+      }
+    },
+    {
+      "platform": "douyin",
+      "sampled_at": "2026-11-30T19:49:36+08:00",
+      "source": "tikhub",
+      "hours_since_publish": 144.27,
+      "bucket": "7d",
+      "label": "≈7d（实测 144.27h）",
+      "metrics": {
+        "likes": 15,
+        "collects": 6,
+        "comments": 0,
+        "shares": 2
+      }
     }
   ]
 }
