@@ -17,5 +17,20 @@
       "published_at": "2026-11-27T18:42:48+08:00"
     }
   },
-  "samples": []
+  "samples": [
+    {
+      "platform": "douyin",
+      "sampled_at": "2026-12-03T19:53:48+08:00",
+      "source": "tikhub",
+      "hours_since_publish": 145.18,
+      "bucket": "7d",
+      "label": "≈7d（实测 145.18h）",
+      "metrics": {
+        "likes": 23,
+        "collects": 0,
+        "comments": 4,
+        "shares": 2
+      }
+    }
+  ]
 }
