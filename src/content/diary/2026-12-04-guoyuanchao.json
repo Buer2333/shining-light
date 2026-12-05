@@ -3,11 +3,13 @@
   "slug": "guoyuanchao",
   "title": "郭源潮里那个少年，后来去哪了🍂",
   "pillar": "炫技卡点",
-  "status": "scheduled",
+  "status": "published",
   "date": "2026-12-04",
   "platforms": {
     "xhs": {
-      "title": "郭源潮里那个少年，后来去哪了🍂"
+      "title": "自由早晚乱余生🍂",
+      "url": "https://www.xiaohongshu.com/explore/6b1299b1000000000d038aeb",
+      "published_at": "2026-12-04T18:45:05+08:00"
     },
     "douyin": {
       "title": "郭源潮里那个少年，后来去哪了🍂",
@@ -15,5 +17,34 @@
       "published_at": "2026-12-04T18:46:35+08:00"
     }
   },
-  "samples": []
+  "samples": [
+    {
+      "platform": "xhs",
+      "sampled_at": "2026-12-05T13:57:58+08:00",
+      "source": "tikhub",
+      "hours_since_publish": 19.21,
+      "bucket": "24h",
+      "label": "≈24h（实测 19.21h）",
+      "metrics": {
+        "likes": 2,
+        "collects": 1,
+        "comments": 0,
+        "shares": 0
+      }
+    },
+    {
+      "platform": "douyin",
+      "sampled_at": "2026-12-05T13:58:03+08:00",
+      "source": "tikhub",
+      "hours_since_publish": 19.19,
+      "bucket": "24h",
+      "label": "≈24h（实测 19.19h）",
+      "metrics": {
+        "likes": 9,
+        "collects": 0,
+        "comments": 0,
+        "shares": 0
+      }
+    }
+  ]
 }
