@@ -45,6 +45,34 @@
         "comments": 0,
         "shares": 0
       }
+    },
+    {
+      "platform": "xhs",
+      "sampled_at": "2026-12-07T07:58:41+08:00",
+      "source": "tikhub",
+      "hours_since_publish": 61.23,
+      "bucket": "72h",
+      "label": "≈72h（实测 61.23h）",
+      "metrics": {
+        "likes": 2,
+        "collects": 1,
+        "comments": 0,
+        "shares": 0
+      }
+    },
+    {
+      "platform": "douyin",
+      "sampled_at": "2026-12-07T07:58:44+08:00",
+      "source": "tikhub",
+      "hours_since_publish": 61.2,
+      "bucket": "72h",
+      "label": "≈72h（实测 61.2h）",
+      "metrics": {
+        "likes": 9,
+        "collects": 0,
+        "comments": 1,
+        "shares": 0
+      }
     }
   ]
 }
