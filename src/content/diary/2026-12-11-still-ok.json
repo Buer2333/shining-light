@@ -3,11 +3,13 @@
   "slug": "still-ok",
   "title": "年底的还行，换个角度看是另外两个字",
   "pillar": "组织观察",
-  "status": "scheduled",
+  "status": "published",
   "date": "2026-12-11",
   "platforms": {
     "xhs": {
-      "title": "年底的还行，换个角度看是另外两个字"
+      "title": "“最近过得咋样”",
+      "url": "https://www.xiaohongshu.com/explore/6b1bfb58000000002a00f87c",
+      "published_at": "2026-12-11T21:32:08+08:00"
     },
     "douyin": {
       "title": "“最近过得咋样” #常用AI工具推荐 #宝藏经验分享计划 #年终总结 #当代年轻",
@@ -15,5 +17,20 @@
       "published_at": "2026-12-11T21:36:18+08:00"
     }
   },
-  "samples": []
+  "samples": [
+    {
+      "platform": "douyin",
+      "sampled_at": "2026-12-12T22:02:54+08:00",
+      "source": "tikhub",
+      "hours_since_publish": 24.44,
+      "bucket": "24h",
+      "label": "≈24h（实测 24.44h）",
+      "metrics": {
+        "likes": 2,
+        "collects": 0,
+        "comments": 0,
+        "shares": 0
+      }
+    }
+  ]
 }
