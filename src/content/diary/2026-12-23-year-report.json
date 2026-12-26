@@ -45,6 +45,20 @@
         "comments": 0,
         "shares": 0
       }
+    },
+    {
+      "platform": "douyin",
+      "sampled_at": "2026-12-26T12:45:46+08:00",
+      "source": "tikhub",
+      "hours_since_publish": 65.74,
+      "bucket": "72h",
+      "label": "≈72h（实测 65.74h）",
+      "metrics": {
+        "likes": 3,
+        "collects": 0,
+        "comments": 1,
+        "shares": 0
+      }
     }
   ]
 }
