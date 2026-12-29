@@ -87,6 +87,20 @@
         "comments": 0,
         "shares": 0
       }
+    },
+    {
+      "platform": "xhs",
+      "sampled_at": "2026-12-29T12:47:49+08:00",
+      "source": "tikhub",
+      "hours_since_publish": 185.35,
+      "bucket": "7d",
+      "label": "≈7d（实测 185.35h）",
+      "metrics": {
+        "likes": 0,
+        "collects": 0,
+        "comments": 0,
+        "shares": 0
+      }
     }
   ]
 }
