@@ -17,5 +17,34 @@
       "published_at": "2026-12-30T19:45:14+08:00"
     }
   },
-  "samples": []
+  "samples": [
+    {
+      "platform": "xhs",
+      "sampled_at": "2026-12-31T21:29:11+08:00",
+      "source": "tikhub",
+      "hours_since_publish": 25.74,
+      "bucket": "24h",
+      "label": "≈24h（实测 25.74h）",
+      "metrics": {
+        "likes": 0,
+        "collects": 1,
+        "comments": 0,
+        "shares": 0
+      }
+    },
+    {
+      "platform": "douyin",
+      "sampled_at": "2026-12-31T21:29:19+08:00",
+      "source": "tikhub",
+      "hours_since_publish": 25.73,
+      "bucket": "24h",
+      "label": "≈24h（实测 25.73h）",
+      "metrics": {
+        "likes": 3,
+        "collects": 0,
+        "comments": 2,
+        "shares": 0
+      }
+    }
+  ]
 }
