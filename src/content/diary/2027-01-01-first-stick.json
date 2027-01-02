@@ -1,0 +1,50 @@
+{
+  "no": "NO.60",
+  "slug": "first-stick",
+  "title": "它是不是偷看我手机了",
+  "pillar": "炫技卡点",
+  "status": "published",
+  "date": "2027-01-01",
+  "platforms": {
+    "xhs": {
+      "title": "它是不是偷看我手机了",
+      "url": "https://www.xiaohongshu.com/explore/6b378797000000002a00e660",
+      "published_at": "2027-01-01T19:01:43+08:00"
+    },
+    "douyin": {
+      "title": "它是不是偷看我手机了",
+      "url": "https://www.douyin.com/video/7725793075533181930",
+      "published_at": "2027-01-01T19:02:57+08:00"
+    }
+  },
+  "samples": [
+    {
+      "platform": "xhs",
+      "sampled_at": "2027-01-02T18:26:31+08:00",
+      "source": "tikhub",
+      "hours_since_publish": 23.41,
+      "bucket": "24h",
+      "label": "≈24h（实测 23.41h）",
+      "metrics": {
+        "likes": 5,
+        "collects": 0,
+        "comments": 0,
+        "shares": 0
+      }
+    },
+    {
+      "platform": "douyin",
+      "sampled_at": "2027-01-02T18:26:33+08:00",
+      "source": "tikhub",
+      "hours_since_publish": 23.39,
+      "bucket": "24h",
+      "label": "≈24h（实测 23.39h）",
+      "metrics": {
+        "likes": 2,
+        "collects": 0,
+        "comments": 0,
+        "shares": 0
+      }
+    }
+  ]
+}
